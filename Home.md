@@ -1,1 +1,1 @@
-![](https://yadi.sk/i/w_xKh6tW37wjzt)
+![](https://github.com/maledog/ssc3/blob/master/ssc3_schema.png)
