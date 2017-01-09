@@ -1,3 +1,1 @@
-![](https://yadi.sk/i/gXkuqDtk37wi89)Welcome to the ssc3 wiki!
-Общая схема взаимодействия между компонентами системы
-![](https://yadi.sk/i/QVtRLNvh37wf8N)
+![](https://disk.yandex.ru/client/disk/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B?display=normal&groupBy=none&order=1&selected=%2Fdisk%2F%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B%2Fssc3_schema.jpg&sort=name&view=list&wasAsideAnimated=true&typeClustering=geo&action=null&idAlbum=undefined&selectionSource=listing&idApp=client&dialog=slider&idDialog=%2Fdisk%2F%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B%2Fssc3_schema.jpg)
